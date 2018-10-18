@@ -11,7 +11,7 @@
 [ngizani@localhost ~]$  ssh ng2016@volcan.jb.man.ac.uk
  ng2016@volcan.jb.man.ac.uk's password:                               
 
-                        ----------
+                     
 
 The following assumes you already have vnc session :1 running on fermi. 
 
@@ -22,6 +22,7 @@ Once the ssh connection from your local machine to volcan is established then yo
 
 [ngizani@localhost ~]$ 
 ssh -L 5901:fermi.jb.man.ac.uk:5901 ng2016@volcan.jb.man.ac.uk ng2016@volcan.jb.man.ac.uk's 
+
 password: 
 
 
@@ -37,14 +38,14 @@ opens a vnc window with password
 **5) On Fermi xterm**
 
 ng@fermi ~ > ssh -X hecate
+
 ng@hecate's password: 
 
 
 Data on fermi in /local/scratch/ng
 
 Data on hecate in /local3/scratch/ng
-                                                                          						------
-
+                                                                          						
 ## **VNC commands**
 
 **(A) View vnc sessions running**
@@ -71,9 +72,6 @@ then vnc command gives a number, which I use in 59##
 (D) To see what vnc sessions you are currently running on fermi, for example, 
 
 ps -ef | grep -i vnc | grep -i ng2016
-
-
-
 
 
 
