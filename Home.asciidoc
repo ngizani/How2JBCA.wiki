@@ -44,18 +44,19 @@ ng@hecate's password:
 Data on fermi in /local/scratch/ng
 
 Data on hecate in /local3/scratch/ng
-                                                                          						
+                                                                          					
+	
 ## **VNC commands**
 
 **(A) View vnc sessions running**
 
 $ vncserver -list
 
-**B) Kill a vnc session**
+**(B) Kill a vnc session**
 
 $ vncserver -kill :30 (for example, or 1, or … just number)
 
-**(C) If fermi gets rebooted I'll need to ssh on again and start a new session with **
+**( C) If fermi gets rebooted I'll need to ssh on again and start a new session with **
 
 $ vncserver :1 -geometry  1700x1000
 
@@ -68,7 +69,7 @@ vncserver -geometry  1700x1000
 then vnc command gives a number, which I use in 59##
 
 
-(D) To see what vnc sessions you are currently running on fermi, for example, 
+(D) To see what vnc sessions you are currently running on fermi 
 
 ps -ef | grep -i vnc | grep -i ng2016
 
