@@ -45,7 +45,7 @@ Data on fermi in /local/scratch/ng
 Data on hecate in /local3/scratch/ng
                                                                           						------
 
-# **VNC commands**
+## **VNC commands**
 
 **(A) View vnc sessions running**
 
