@@ -10,7 +10,6 @@
 
 [ngizani@localhost ~]$  ssh ng2016@volcan.jb.man.ac.uk
  ng2016@volcan.jb.man.ac.uk's password:                               
-
                      
 
 The following assumes you already have vnc session :1 running on fermi. 
@@ -21,18 +20,15 @@ Once the ssh connection from your local machine to volcan is established then yo
 **3) open a tunnel on a terminal locally**
 
 [ngizani@localhost ~]$ 
-ssh -L 5901:fermi.jb.man.ac.uk:5901 ng2016@volcan.jb.man.ac.uk ng2016@volcan.jb.man.ac.uk's 
-
-password: 
+ssh -L 5901:fermi.jb.man.ac.uk:5901 ng2016@volcan.jb.man.ac.uk 
+$ password: 
 
 
 **4) open a vncviewer on your local machine**
 
-this will open the vnc session on fermi
-
 [ngizani@localhost ~]$ vncviewer localhost:1 
 
-opens a vnc window with password
+opens a vnc session on fermi with password
 
 
 **5) On Fermi xterm**
