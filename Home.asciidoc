@@ -8,8 +8,10 @@
 
 **2) ssh connection from your local machine to volcan **
 
-[ngizani@localhost ~]$  ssh ng2016@volcan.jb.man.ac.uk
- ng2016@volcan.jb.man.ac.uk's password:                               
+[ngizani@localhost ~]$  
+ssh ng2016@volcan.jb.man.ac.uk
+
+ng2016@volcan.jb.man.ac.uk's password:                               
                      
 
 The following assumes you already have vnc session :1 running on fermi. 
@@ -21,6 +23,7 @@ Once the ssh connection from your local machine to volcan is established then yo
 
 [ngizani@localhost ~]$ 
 ssh -L 5901:fermi.jb.man.ac.uk:5901 ng2016@volcan.jb.man.ac.uk 
+
 $ password: 
 
 
