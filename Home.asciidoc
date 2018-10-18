@@ -69,8 +69,7 @@ vncserver -geometry  1700x1000
 
 then vnc command gives a number, which I use in 59xx
 
-
-** (D) To see what vnc sessions you are currently running on fermi **
+**(D) To see what vnc sessions you are currently running on fermi**
 
 ps -ef | grep -i vnc | grep -i ng2016
 
