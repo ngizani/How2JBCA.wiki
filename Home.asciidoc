@@ -1,6 +1,7 @@
-****Welcome to the How2JBCA wiki!****
+##  How 2 enter Fermi and work with AIPS
 
 **1) Enter volcan firewall **
+
 
 ![](/home/ngizani/Pictures/volcan.png)
 
@@ -76,3 +77,5 @@ ps -ef | grep -i vnc | grep -i ng2016
 
 
 
+
+***
